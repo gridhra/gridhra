@@ -25,11 +25,11 @@ IT engineer based in Saitama. I build tools for my own work and study.
 Notes on what I make and think are on [gridhra.com](https://gridhra.com) and
 [Cosense](https://scrapbox.io/aquila).
 
-Interests: astronomy, geography, mythology, philosophy, literature and poetry, film, law, art, organizations and management.
+Interests: astronomy, geography, mythology, philosophy, literature, film, law, art, organizations and management.
 
 埼玉在住のITエンジニアです。仕事や学びに使う道具を自作しています。制作物の記録や考えたことは[gridhra.com](https://gridhra.com)と[Cosense](https://scrapbox.io/aquila)に書いています。
 
-関心のある分野は、天文学、地理学、神話学、哲学、文学、映画、法学、美術史、組織とマネジメントです。
+関心のある分野は、天文学、地理学、神話学、哲学、文学、映画、法学、美術、組織とマネジメントです。
 
 ## Works
 
